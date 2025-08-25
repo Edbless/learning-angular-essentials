@@ -8,7 +8,7 @@ import { FormsModule } from '@angular/forms';
   templateUrl: './app.html',
   standalone: false,
   styleUrl: './app.css',
-   imports: [FormsModule]
+
 })
 export class App {
   Title = 'My First Angular App';
